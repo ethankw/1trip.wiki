@@ -16,9 +16,11 @@
 
 </br>
 ##第1步：「用户资料」页面
+
 ![](http://opq8cw301.bkt.clouddn.com/User%20Profile.png)
-![](http://opq8cw301.bkt.clouddn.com/User%20Profile.png)
+
 ![](http://opq8cw301.bkt.clouddn.com/Choose%20an%20Action.png)
+
 `拉黑`
 `举报`
 `取消`
@@ -27,7 +29,9 @@
 
 </br>
 ##第2步：「举报原因」ActionSheet
+
 ![](http://opq8cw301.bkt.clouddn.com/Reasons%20for%20Report.png)
+
 `对方给我发送垃圾评论或回复`
 `对方发布了大量不合适的内容`
 `取消`
@@ -37,7 +41,9 @@
 
 </br>
 ##第3步：「举报成功」对话框
+
 ![](http://opq8cw301.bkt.clouddn.com/Reported.png)
+
 `举报已提交`
 `谢谢你对「Five」社区做出的贡献。我们将会认真核实你举报的内容。`
 `关闭`
