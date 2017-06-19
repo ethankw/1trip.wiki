@@ -1,12 +1,12 @@
-#9.3 举报用户（Report an User）
+# 9.3 举报用户（Report an User）
 
 > 针对 iOS 版本：1.0
 > 针对 Android 版本：1.0
 > 作者：Ethan
 > 最后修改时间：2017年06月19日
 
-</br>
-##功能描述
+\</br\>
+## 功能描述
 
 - 「举报用户」是一个不可逆的操作。用户A举报用户B后，A不可撤销此操作。如果用户A尝试再次举报B，会出现对应的提示，无法继续操作。
 - 用户A举报用户B后，举报的细节被上报到管理后台，用户B不会收到任何通知，也不会知道是谁举报的。
@@ -14,12 +14,12 @@
 - 一对用户之间只能单向举报一次。如果用户A举报了用户B，不管处理结果如何，B有没有收到处罚，如果A之后尝试再次举报用户B，则仍然会看到举报成功的提示，客户端也会将这次举报行为上报到服务器端，但是服务器端会视为重复举报，不会生成重复的记录，即不会再次处理。
 - 多个用户可以对同一个用户进行多次举报。如果用户A举报了用户B，不管处理结果如何，B有没有收到处罚，用户C、D、E或其它用户都还可以举报用户B，服务器端会生成多条记录，方便管理员排序，优先处理行为更恶劣的用户。
 
-</br>
-##第1步：「用户资料」页面
+\</br\>
+## 第1步：「用户资料」页面
 
-![](http://opq8cw301.bkt.clouddn.com/User%20Profile.png)
+![](#)(http://opq8cw301.bkt.clouddn.com/User%20Profile.png)
 
-![](http://opq8cw301.bkt.clouddn.com/Choose%20an%20Action.png)
+![](#)(http://opq8cw301.bkt.clouddn.com/Choose%20an%20Action.png)
 
 `拉黑`
 `举报`
@@ -27,10 +27,10 @@
 - 点击「…」（更多）图标以弹出 ActionSheet （动画效果：Up Slide），点击「举报」按钮，切换到「举报原因」的 ActionSheet。（动画效果：上一个 ActionSheet：DownSlide，当前 ActionSheet：Up Slide）。
 - 点击「取消」按钮，则关闭当前 ActionSheet。（动画效果：Down Slide）。
 
-</br>
-##第2步：「举报原因」ActionSheet
+\</br\>
+## 第2步：「举报原因」ActionSheet
 
-![](http://opq8cw301.bkt.clouddn.com/Reasons%20for%20Report.png)
+![](#)(http://opq8cw301.bkt.clouddn.com/Reasons%20for%20Report.png)
 
 `对方给我发送垃圾评论或回复`
 `对方发布了大量不合适的内容`
@@ -39,10 +39,10 @@
 - 这个操作是异步的，默认认为操作一定可以成功。
 - 点击「取消」按钮，则关闭当前 ActionSheet。（动画效果：Down Slide）。
 
-</br>
-##第3步：「举报成功」对话框
+\</br\>
+## 第3步：「举报成功」对话框
 
-![](http://opq8cw301.bkt.clouddn.com/Reported.png)
+![](#)(http://opq8cw301.bkt.clouddn.com/Reported.png)
 
 `举报已提交`
 `谢谢你对「Five」社区做出的贡献。我们将会认真核实你举报的内容。`
