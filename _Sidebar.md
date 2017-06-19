@@ -1,5 +1,4 @@
 - [[2. 账户和资料（Account & Profile）|2. 账户和资料（Account & Profile）]]
-
    - [[2.1 注册账户（Register an Account）|2.1 注册账户（Register an Account）]]
 
    - [[2.2 登录账户（Login to an Account）|2.2 登录账户（Login to an Account）]]
