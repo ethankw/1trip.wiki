@@ -17,6 +17,7 @@
 </br>
 ##第1步：「用户资料」页面
 ![](http://opq8cw301.bkt.clouddn.com/User%20Profile.png)
+![](http://opq8cw301.bkt.clouddn.com/User%20Profile.png)
 ![](http://opq8cw301.bkt.clouddn.com/Choose%20an%20Action.png)
 `拉黑`
 `举报`
